@@ -2,9 +2,6 @@
 
 An interactive **Microsoft Power BI** Business Intelligence dashboard for tracking sales pipeline health, regional revenue distribution, monthly seasonality, and deal-stage progression across a multi-dimensional CRM dataset.
 
-> **Suggested GitHub Repo Name:** `revenue-opportunity-sales-dashboard`  
-> **Suggested GitHub Description:** Interactive Power BI dashboard analyzing $10.26bn in revenue opportunities and 299K pipeline deals using Star Schema modeling, custom tooltips, geospatial mapping, and natural-language Q&A.
-
 ---
 
 ## Dashboard Preview
@@ -102,13 +99,3 @@ The dashboard uses a relational **Star Schema** connecting a central fact table 
 - **Target vs. Actual Tracking:** Add a monthly goals dataset with gauge charts.
 - **Key Influencers Visual:** Use Power BI AI visuals to identify top drivers of Closed-Won deals.
 - **Automated Refresh:** Publish to Power BI Service with scheduled data refreshes.
-
----
-
-## Authors
-
-- **Adithya Ramesh Shenoy** (252240014)
-- **Uzair Afnan Farooq Shaikh** (252240013)
-
-*Data Visualization Lab Final Project — M.Tech Computer Engineering (AI & Data Science), Veermata Jijabai Technological Institute (VJTI), Mumbai (2025–26).*  
-*Guided by Prof. Prachi Shinde.*
