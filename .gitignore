@@ -1,0 +1,13 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary Power BI / Office files
+~$*
+*.tmp
+*.bak
+
+# Editor folders
+.vscode/
+.idea/
