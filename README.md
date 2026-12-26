@@ -91,11 +91,3 @@ The dashboard uses a relational **Star Schema** connecting a central fact table 
 4. Explore the **Opportunity overview** and **Opportunity detail (Q&A)** report pages.
 
 > For a quick preview without Power BI Desktop, view the images above or open [`docs/dashboard-export.pdf`](docs/dashboard-export.pdf) and [`docs/project-report.pdf`](docs/project-report.pdf).
-
----
-
-## Future Enhancements
-
-- **Target vs. Actual Tracking:** Add a monthly goals dataset with gauge charts.
-- **Key Influencers Visual:** Use Power BI AI visuals to identify top drivers of Closed-Won deals.
-- **Automated Refresh:** Publish to Power BI Service with scheduled data refreshes.
